@@ -81,7 +81,7 @@ public final class UISoundManager {
         if (muted || masterVolume <= 0f) return;
         Minecraft client = Minecraft.getInstance();
         if (client.player == null) return;
-        client.getSoundManager().play(SimpleSoundInstance.forUI(event, pitch, volume * masterVolume));
+        client.getSoundManager().play(SimpleSoundInstance.forUI(Holder.direct(event), pitch, volume * masterVolume));
     }
 
     /**

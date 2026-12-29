@@ -5,6 +5,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.16.0+26.4] — 2026-12-29
+
+### Changed
+- **Minecraft 26.4** - Same library, updated to 26.4.1: screens and the HUD overlay read the mouse and partial tick from `GuiGraphicsExtractor`, UI sounds use the new holder-based factory. Needs PocketCanvasCore `1.0.0+26.4`.
+
+---
+
 ## [1.16.0] — 2026-04-03
 
 ### Added

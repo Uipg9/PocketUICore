@@ -168,7 +168,7 @@ public class HoverButton extends UIComponent {
     private void playClickSound() {
         Minecraft client = Minecraft.getInstance();
         client.getSoundManager().play(
-                SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK.value(), 1.0f));
+                SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
     }
 
     // =====================================================================

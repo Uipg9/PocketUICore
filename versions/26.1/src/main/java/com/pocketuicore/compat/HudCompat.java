@@ -10,11 +10,10 @@ public final class HudCompat {
     public static void register() {
         HudElementRegistry.addLast(
             Identifier.fromNamespaceAndPath("pocketuicore", "main_overlay"),
-            (guiGraphics, tickCounter) -> {
-                if (tickCounter == null) return;
+            guiGraphics -> {
                 GuiGraphicsAdapter renderCtx = new GuiGraphicsAdapter(
                         guiGraphics,
-                        tickCounter.getGameTimeDeltaPartialTick(false));
+                        guiGraphics.deltaTracker().getGameTimeDeltaPartialTick(false));
                 HudOverlayComponent.renderAll(new PocketCanvas(renderCtx));
             });
     }

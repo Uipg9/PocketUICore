@@ -35,7 +35,7 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
     // PocketCanvasCore dependency (from mavenLocal)
-    implementation "com.pocketcanvascore:pocketcanvascore:1.0.0+26.3"
+    implementation "com.pocketcanvascore:pocketcanvascore:1.0.0+26.4"
 
     // Note: lwjgl-sdl (SDL3) is already on Minecraft's compile/runtime classpath; no extra dependency needed.
 

@@ -1,6 +1,6 @@
 # PocketUICore
 
-A dark-mode procedural UI framework for Minecraft 26.1.1 (Fabric). Zero textures - every shape, shadow, gradient, and button is drawn with code.
+A dark-mode procedural UI framework for Minecraft 26.4 (Fabric). Zero textures - every shape, shadow, gradient, and button is drawn with code.
 
 ## Features
 
@@ -29,9 +29,9 @@ A dark-mode procedural UI framework for Minecraft 26.1.1 (Fabric). Zero textures
 
 | Dependency | Version |
 |-----------|---------|
-| Minecraft | 26.1.1 |
+| Minecraft | 26.4 |
 | Fabric Loader | >= 0.18.6 |
-| Fabric API | 0.145.3+26.1.1 |
+| Fabric API | 0.170.1+26.4.1 |
 | Java | 25 |
 
 ## Installation

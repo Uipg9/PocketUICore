@@ -106,8 +106,11 @@ public abstract class PocketScreen extends Screen {
     // =====================================================================
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor ctx, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(ctx, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor ctx) {
+        super.extractRenderState(ctx);
+        int mouseX = ctx.mouseX();
+        int mouseY = ctx.mouseY();
+        float delta = ctx.partialTicks();
         GuiGraphicsAdapter nativeCtx = new GuiGraphicsAdapter(ctx, delta);
         PocketCanvas canvas = new PocketCanvas(nativeCtx);
         RenderContext rc = RenderContexts.from(canvas);
